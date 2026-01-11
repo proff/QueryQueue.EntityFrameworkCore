@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>PipelineExtensions.EntityFrameworkCore</id>
+    <version>6.0.0</version>
+    <title>pipeline extensions API for EntityFrameworkCore</title>
+    <authors>Aleksandr Ovchinnikov</authors>
+    <owners>Aleksandr Ovchinnikov</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="expression">MIT</license>
+    <description>pipeline extensions API for EntityFrameworkCore</description>
+    <dependencies>
+      <dependency id="Microsoft.EntityFrameworkCore" version="[6.0.0,6.1.0)" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="bin\release\net6.0\PipelineExtensions.EntityFrameworkCore.dll" target="Lib\net6.0\PipelineExtensions.EntityFrameworkCore.dll" />
+  </files>
+</package>

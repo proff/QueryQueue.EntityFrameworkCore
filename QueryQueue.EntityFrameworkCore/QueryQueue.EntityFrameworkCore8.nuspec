@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>QueryQueue.EntityFrameworkCore</id>
+    <version>8.0.0</version>
+    <title>Async query queue for Entity Framework Core</title>
+    <authors>Aleksandr Ovchinnikov</authors>
+    <owners>Aleksandr Ovchinnikov</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="expression">MIT</license>
+    <description>Async query queue for Entity Framework Core</description>
+    <dependencies>
+      <dependency id="Microsoft.EntityFrameworkCore" version="[8.0.0,8.1.0)" />
+      <dependency id="Microsoft.VisualStudio.Threading" version="17.0.64" />
+      <dependency id="PipelineExtensions.EntityFrameworkCore" version="[8.0.0,8.1.0)" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="bin\release\net8.0\QueryQueue.EntityFrameworkCore.dll" target="lib\net8.0\QueryQueue.EntityFrameworkCore.dll" />
+  </files>
+</package>
